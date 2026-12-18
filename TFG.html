@@ -197,13 +197,14 @@
 
         <!-- SECCIÓN 06: HERO CON BOTÓN INTERACTIVO DE ESTRELLAS Y VÍDEO -->
         <section class="tfg-section tfg-hero-section">
-            <img src="https://picsum.photos/id/1059/1920/1080" alt="Avalon Brand Film Background" class="tfg-hero-bg">
+            <img src="img/avalon/fotos/_T7A7927.jpg" alt="Avalon Brand Film Background" class="tfg-hero-bg">
             <div class="tfg-hero-overlay"></div>
             <div class="tfg-hero-content">
                 <div class="tfg-page-num-hero">06</div>
-                <h2 class="tfg-hero-title">AVALON BRAND FILM</h2>
+                <h2 class="tfg-hero-title">CONCEPT VIDEO</h2>
                 
-                <button class="tfg-star-btn" data-video-id="dQw4w9WgXcQ">
+                <!-- Se ha cambiado data-video-id a "Amc32qBV5og" -->
+                <button class="tfg-star-btn" data-video-id="Amc32qBV5og">
                     <svg class="tfg-btn-star star-tl" viewBox="0 0 100 100"><polygon points="50,0 62,38 100,50 62,62 50,100 38,62 0,50 38,38"/></svg>
                     <svg class="tfg-btn-star star-tr" viewBox="0 0 100 100"><polygon points="50,0 62,38 100,50 62,62 50,100 38,62 0,50 38,38"/></svg>
                     <span class="tfg-btn-text">REPRODUCIR VÍDEO</span>
@@ -230,9 +231,9 @@
             </div>
         </section>
 
-        <!-- SECCIÓN 08: SHOWCASE CAMPAÑA CON RECTÁNGULO FLOTANTE -->
+       <!-- SECCIÓN 08: SHOWCASE CAMPAÑA CON RECTÁNGULO FLOTANTE -->
         <section class="tfg-section tfg-campaign-section">
-            <img src="https://picsum.photos/id/1069/1920/1080" alt="Avalon Campaign Visual" class="tfg-campaign-bg">
+            <img src="img/avalon/casco poster cuadro 2.jpg" alt="Avalon Campaign Visual" class="tfg-campaign-bg">
             <div class="tfg-campaign-content">
                 <div class="tfg-floating-card">
                     <div class="tfg-page-num-card">08</div>
@@ -240,12 +241,22 @@
                     <p class="tfg-card-desc">
                         Explora la narrativa audiovisual desarrollada para la campaña global de Avalon. Un recorrido a través de la atmósfera, sonido y ritmo visual.
                     </p>
-                    <button class="tfg-card-video-btn" data-video-id="L_LUpnjgPso">
+                    
+                    <!-- Cambiamos data-video-id por data-video-src apuntando a tu archivo local -->
+                    <button class="tfg-card-video-btn" data-video-src="img/otros/Martin.Elena_Avalon_Spot.Reel.mp4">
                         <span class="tfg-play-icon">▲</span> VER CAMPAÑA
                     </button>
                 </div>
             </div>
         </section>
+        <!-- MODAL PARA VÍDEOS LOCALES (.MP4) -->
+<div id="localVideoModal" class="local-video-modal">
+    <div id="localModalOverlay" class="local-modal-overlay"></div>
+    <div class="local-modal-content">
+        <button id="closeLocalVideoModal" class="local-close-btn">&times;</button>
+        <video id="localVideoPlayer" controls style="width: 100%; max-height: 80vh; border-radius: 8px;"></video>
+    </div>
+</div>
 
     </div>
 
